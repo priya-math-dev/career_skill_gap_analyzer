@@ -42,6 +42,11 @@ This project helps users:
 - Add GUI version
 - Expand job roles
 
+## 📸 Sample Output
+
+![Project Output](output_screenshot.png)
+
 
 👩‍💻 Developed by
+
 Priya V
